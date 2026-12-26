@@ -1,0 +1,30 @@
+# The Hidden Cards 2027
+
+> A fictional three-day festival of fantasy card games (student project, Web Design, CZU Prague). Friday 23 – Sunday 25 April 2027, daily 10:00–22:00, Prague Congress Centre, 5. května 1640/65, Prague 4 (metro C Vyšehrad). All people, clubs and sellers are invented.
+
+The site is plain HTML: every page contains its content without JavaScript. Each session, game, performer and club has its own page.
+
+## Main pages
+- [Programme](pages/programme.html): all 75 sessions by day, with filters and a calendar view; each session has its own page (pages/session-<id>.html)
+- [Games](pages/games.html): the 7 games and a quiz that recommends one
+- [Performers](pages/performers.html): 65 hosts, coaches, players, judges and artists, grouped by role
+- [Venue](pages/venue.html): address, metro, accessibility, floor plan of the 6 zones, Trading Market sellers
+- [Take Part](pages/take-part.html): play groups, cosplay contest, looking-for-opponent board
+- [Kids' VR Room](pages/kids-vr.html): supervised VR for children aged 6–14 in one-hour slots
+- [Clubs](pages/clubs.html): card game clubs in Prague
+- [Practical Info](pages/info.html): tickets and prices, opening hours, FAQ
+- [Search](pages/search.html?q=Sorcery): search across sessions, games, performers, sellers and clubs
+
+## Games
+- [Magic: The Gathering](pages/game-mtg.html)
+- [Flesh and Blood](pages/game-fab.html)
+- [Sorcery: Contested Realm](pages/game-sorcery.html)
+- [Grand Archive](pages/game-grand-archive.html)
+- [The Lord of the Rings: The Card Game](pages/game-lotr-lcg.html)
+- [Shadowverse: Evolve](pages/game-shadowverse.html)
+- [Ashes Reborn](pages/game-ashes.html)
+
+## Key facts
+- Tickets: day ticket 390 CZK, weekend pass 890 CZK, family day ticket 990 CZK, children under 6 free
+- Competition: qualifiers on Friday and Saturday (Medium and Hard groups), Grand Finals on Sunday
+- Personal plan (My Festival) and bookings are saved only in the visitor's browser
